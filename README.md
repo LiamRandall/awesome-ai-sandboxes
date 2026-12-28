@@ -578,6 +578,25 @@ Sandbox API for AI agents. Each sandbox is a Cloud Hypervisor microVM with its o
 
 ---
 
+### [Cosmonic](https://cosmonic.com)
+[Website](https://cosmonic.com) | [Docs](https://cosmonic.com/docs/) | [GitHub](https://github.com/cosmonic)
+
+Sandboxes for AI agents and MCP servers that run as WebAssembly components, on a developer machine (Cosmonic Desktop) or any Kubernetes cluster (Cosmonic Control).
+
+- **Isolation:** WebAssembly components on wasmCloud (built on Wasmtime)
+- **Key features:** Egress denied by default, per-host and per-folder grants, credential brokering (components never see model keys), MCP server, runs Codex, Goose and Pi on Desktop; workload identity, built-in ingress, high availability and Helm install on Control
+- **Cold start:** ~0.2 ms per component instance inside a running host (self-measured)
+- **Max session:** Not specified
+- **Snapshots / Forking:** Not specified
+- **Stateful:** Not specified
+- **GPU:** Yes (NVIDIA, experimental, Cosmonic Control only)
+- **BYOC / Self-host:** Yes
+- **SDKs:** Cosmonic Agent SDK, Rust
+- **License:** Proprietary (wasmCloud runtime is Apache 2.0)
+- **Pricing:** Desktop free for personal use; Control has a free tier and custom Enterprise pricing
+
+---
+
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the entry template and source policy.
